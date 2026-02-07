@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+torch
+diffusers
+transformers
+accelerate
+safetensors
+pydantic
+python-multipart
+pillow
+xformers
+pyngrok
